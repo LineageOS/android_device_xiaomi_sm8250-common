@@ -1,0 +1,35 @@
+//
+// Copyright (C) 2026 Flicker372 <flicker372@outlook.com>
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libqmi_compat",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["qmi_compat.cpp"],
+    cpp_std: "c++17",
+    stl: "none",
+
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wconversion",
+        "-Wsign-conversion",
+        "-fvisibility=hidden",
+    ],
+
+    shared_libs: [
+        "libdl",
+        "liblog",
+    ],
+
+    version_script: "exports.map",
+
+    ldflags: [
+        "-Wl,-z,global",
+        "-Wl,-z,now",
+    ],
+}

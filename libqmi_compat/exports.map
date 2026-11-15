@@ -1,0 +1,7 @@
+{
+    global:
+        qmi_idl_message_encode;
+        qmi_idl_message_decode;
+    local:
+        *;
+};
