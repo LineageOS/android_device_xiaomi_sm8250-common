@@ -97,6 +97,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.qti.telephony.rc",
+    src: "etc/init.qti.telephony.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.recovery.qcom.rc",
     src: "etc/init.recovery.qcom.rc",
     sub_dir: "init",
