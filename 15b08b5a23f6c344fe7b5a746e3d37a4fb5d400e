@@ -16,6 +16,24 @@
       "message": "You should use models that intended for coding, and my https://github.com/me-cafebabe-aosp-mainline/android_agents",
       "revId": "15b08b5a23f6c344fe7b5a746e3d37a4fb5d400e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52247aea_18bbafe1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32245
+      },
+      "writtenOn": "2026-12-12T18:17:40Z",
+      "side": 1,
+      "message": "but ehm nevermind, that chain looks technically valid for more or less, just not in a really good style",
+      "parentUuid": "6e539986_3e399f5b",
+      "revId": "15b08b5a23f6c344fe7b5a746e3d37a4fb5d400e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
