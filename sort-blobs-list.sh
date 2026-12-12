@@ -9,6 +9,7 @@ set -e
 # List of files to sort
 PROPRIETARY_FILES_TXT=(
     "proprietary-files.txt"
+    "proprietary-files-fingerprint.txt"
     "proprietary-files-phone.txt"
     "proprietary-files-telephony.txt"
 )

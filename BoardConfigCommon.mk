@@ -216,6 +216,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
+ifeq ($(TARGET_SUPPORTS_FINGERPRINT),true)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_fingerprint.xml
+endif
 ifeq ($(TARGET_SUPPORTS_TELEPHONY),true)
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_telephony.xml
 ifneq ($(TARGET_TELEPHONY_SINGLE_SIM),true)
