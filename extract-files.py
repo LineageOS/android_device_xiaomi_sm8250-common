@@ -69,7 +69,7 @@ module = ExtractUtilsModule(
 )
 
 module.add_proprietary_file('proprietary-files-phone.txt').add_copy_files_guard(
-    'TARGET_IS_TABLET', 'true', invert=True
+    'TARGET_SUPPORTS_TELEPHONY', 'true', invert=False
 )
 
 if __name__ == '__main__':
