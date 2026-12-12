@@ -72,9 +72,6 @@ module.add_proprietary_file('proprietary-files-fingerprint.txt').add_copy_files_
     'TARGET_SUPPORTS_FINGERPRINT', 'true',
     invert=False,
 )
-module.add_proprietary_file('proprietary-files-phone.txt').add_copy_files_guard(
-    'TARGET_IS_TABLET', 'true', invert=True
-)
 module.add_proprietary_file('proprietary-files-telephony.txt').add_copy_files_guard(
     'TARGET_SUPPORTS_TELEPHONY', 'true',
     invert=False,
