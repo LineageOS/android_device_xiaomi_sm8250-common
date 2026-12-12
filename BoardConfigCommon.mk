@@ -219,6 +219,9 @@ DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
 ifeq ($(TARGET_SUPPORTS_FINGERPRINT),true)
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_fingerprint.xml
 endif
+ifeq ($(TARGET_USES_QTI_GNSS),true)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_gnss_qti.xml
+endif
 ifeq ($(TARGET_SUPPORTS_TELEPHONY),true)
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_telephony.xml
 ifneq ($(TARGET_TELEPHONY_SINGLE_SIM),true)
