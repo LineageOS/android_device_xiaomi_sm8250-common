@@ -1,0 +1,4 @@
+# Radio (DSDS)
+persist.radio.multisim.config=dsds
+persist.vendor.radio.enable_temp_dds=true
+ro.telephony.default_network=26,26
