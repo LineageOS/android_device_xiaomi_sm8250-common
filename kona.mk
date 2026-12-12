@@ -10,6 +10,21 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # Add common definitions for Qualcomm
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
 
+# Feature flags (defaults derived from TARGET_IS_TABLET when not set by device)
+ifeq ($(TARGET_IS_TABLET),true)
+TARGET_SUPPORTS_TELEPHONY ?= false
+TARGET_TELEPHONY_SINGLE_SIM ?= false
+TARGET_SUPPORTS_FINGERPRINT ?= false
+TARGET_SUPPORTS_GNSS ?= false
+TARGET_USES_QTI_GNSS ?= false
+else
+TARGET_SUPPORTS_TELEPHONY ?= true
+TARGET_TELEPHONY_SINGLE_SIM ?= false
+TARGET_SUPPORTS_FINGERPRINT ?= true
+TARGET_SUPPORTS_GNSS ?= true
+TARGET_USES_QTI_GNSS ?= true
+endif
+
 # Permissions
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
