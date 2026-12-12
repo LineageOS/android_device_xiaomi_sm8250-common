@@ -16,6 +16,23 @@
       "message": "WFD on alioth works again now",
       "revId": "c1599f059480aa96b765328d2334063b4a997c6c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96428d16_200f4fd8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 22176
+      },
+      "writtenOn": "2026-12-12T15:06:37Z",
+      "side": 1,
+      "message": "Looks fine",
+      "revId": "c1599f059480aa96b765328d2334063b4a997c6c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
