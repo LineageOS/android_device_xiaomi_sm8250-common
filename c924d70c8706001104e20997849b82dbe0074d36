@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59ab72c3_6b57a7c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36566
+      },
+      "writtenOn": "2026-12-12T18:50:20Z",
+      "side": 1,
+      "message": "Is the Instagram glitch fixed with this?",
+      "revId": "c924d70c8706001104e20997849b82dbe0074d36",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
