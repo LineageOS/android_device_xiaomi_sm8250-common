@@ -16,6 +16,23 @@
       "message": "Is the Instagram glitch fixed with this?",
       "revId": "c924d70c8706001104e20997849b82dbe0074d36",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84fcb09e_2b997da3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-12T22:31:48Z",
+      "side": 1,
+      "message": "Doesn\u0027t seem to change anything. On the contrary, it triggers on alioth:\n\n    12-12 23:28:15.102 17822 17955 I AdrenoVK-0: Shader compilation failed for shaderType: 1\n    12-12 23:28:15.112 17822 17955 I AdrenoVK-0: Shader compilation failed for shaderType: 1\n    12-12 23:28:16.019 22545 22594 I AdrenoVK-0: QUALCOMM build          : db3d445dbc, Ia06b22fa1a\n    12-12 23:28:16.019 22545 22594 I AdrenoVK-0: Build Date              : 10/04/21\n    12-12 23:28:16.019 22545 22594 I AdrenoVK-0: Shader Compiler Version : EV031.32.02.16\n    12-12 23:28:16.019 22545 22594 I AdrenoVK-0: Build Config            : S P 10.0.7 AArch64\n    12-12 23:28:16.019 22545 22594 I AdrenoVK-0: Driver Path             : /vendor/lib64/hw/vulkan.adreno.so\n    12-12 23:28:16.414 22545 22594 I AdrenoVK-0: Shader compilation failed for shaderType: 1\n    12-12 23:28:16.419 22545 22594 I AdrenoVK-0: Failed to link shaders.\n    12-12 23:28:16.424 22545 22594 I AdrenoVK-0: Shader compilation failed for shaderType: 1\n    12-12 23:28:17.568 22545 22594 I AdrenoVK-0: Shader compilation failed for shaderType: 1\n    12-12 23:29:52.522 22545 22594 I AdrenoVK-0: Shader compilation failed for shaderType: 0\n    12-12 23:29:52.532 22545 22594 I AdrenoVK-0: Shader compilation failed for shaderType: 0",
+      "revId": "c924d70c8706001104e20997849b82dbe0074d36",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
