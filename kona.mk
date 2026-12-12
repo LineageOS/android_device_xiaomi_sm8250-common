@@ -170,7 +170,7 @@ PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
 # Fingerprint
-ifneq ($(TARGET_IS_TABLET),true)
+ifeq ($(TARGET_SUPPORTS_FINGERPRINT),true)
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.xiaomi
 

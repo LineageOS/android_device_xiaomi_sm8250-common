@@ -139,6 +139,9 @@ TARGET_BOARD_PLATFORM := kona
 # Telephony
 TARGET_SUPPORTS_TELEPHONY ?= $(if $(filter true,$(TARGET_IS_TABLET)),false,true)
 
+# Fingerprint
+TARGET_SUPPORTS_FINGERPRINT ?= $(if $(filter true,$(TARGET_IS_TABLET)),false,true)
+
 # Properties
 TARGET_ODM_PROP += $(COMMON_PATH)/odm.prop
 TARGET_PRODUCT_PROP += $(COMMON_PATH)/product.prop
