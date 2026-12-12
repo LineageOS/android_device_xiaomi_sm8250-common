@@ -13,6 +13,7 @@ $(call inherit-product, hardware/qcom-caf/common/common.mk)
 # Feature flags
 TARGET_SUPPORTS_TELEPHONY ?= true
 TARGET_TELEPHONY_SINGLE_SIM ?= false
+TARGET_SUPPORTS_FINGERPRINT ?= true
 
 # Permissions
 PRODUCT_COPY_FILES += \
@@ -178,7 +179,7 @@ PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
 # Fingerprint
-ifneq ($(TARGET_IS_TABLET),true)
+ifeq ($(TARGET_SUPPORTS_FINGERPRINT),true)
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.xiaomi
 
@@ -207,8 +208,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/permissions/privapp-permissions-hotword.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-hotword.xml
 
 # IFAAService
+ifeq ($(TARGET_SUPPORTS_FINGERPRINT),true)
 PRODUCT_PACKAGES += \
     IFAAService
+endif
 
 # ION
 $(call soong_config_set_bool,libion,legacy_impl,true)
@@ -343,6 +346,11 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     init.xiaomi.rc \
     ueventd.qcom.rc
+
+ifeq ($(TARGET_SUPPORTS_FINGERPRINT),true)
+PRODUCT_PACKAGES += \
+    init.xiaomi.fingerprint.rc
+endif
 
 ifeq ($(TARGET_SUPPORTS_TELEPHONY),true)
 PRODUCT_PACKAGES += \
