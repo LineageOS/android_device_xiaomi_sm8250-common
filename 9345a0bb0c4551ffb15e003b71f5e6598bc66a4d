@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87c1dcc0_0ab9543d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-12T13:44:54Z",
+      "side": 1,
+      "message": "This is way too much splitting, GNSS belongs to the telephony guards (our GNSS impl uses the RIL antennas)",
+      "revId": "9345a0bb0c4551ffb15e003b71f5e6598bc66a4d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
