@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "690a8a9c_589cc766",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 35315
+      },
+      "writtenOn": "2026-12-12T13:19:49Z",
+      "side": 1,
+      "message": "https://github.com/LineageOS/charter/blob/main/ai-coding-assistants.md#attribution\n```suggestion\nAssisted-by: LLM - ModelName DeepSeek V4.1 Flash\n```",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 38
+      },
+      "revId": "fc439a463d27ba15cfe8040fa692cc2879a10752",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "a548d3d3_098179ca",
@@ -14,6 +37,29 @@
       "writtenOn": "2026-12-12T12:40:13Z",
       "side": 1,
       "message": "elish uses Airoha GNSS.",
+      "revId": "fc439a463d27ba15cfe8040fa692cc2879a10752",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20ca6652_58308e10",
+        "filename": "kona.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 35315
+      },
+      "writtenOn": "2026-12-12T13:19:49Z",
+      "side": 1,
+      "message": "r u sure these configs are valid?",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 5
+      },
       "revId": "fc439a463d27ba15cfe8040fa692cc2879a10752",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
