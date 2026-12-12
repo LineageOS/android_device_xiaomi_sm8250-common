@@ -97,6 +97,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.qti.gnss.rc",
+    src: "etc/init.qti.gnss.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.qti.telephony.rc",
     src: "etc/init.qti.telephony.rc",
     sub_dir: "init",
