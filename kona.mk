@@ -344,7 +344,6 @@ PRODUCT_PACKAGES += \
     fstab.qcom.vendor_ramdisk
 
 PRODUCT_PACKAGES += \
-    init.class_main.sh \
     init.mdm.sh \
     init.mi.btmac.sh \
     init.qcom.early_boot.sh \
@@ -359,6 +358,12 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     init.xiaomi.rc \
     ueventd.qcom.rc
+
+ifeq ($(TARGET_SUPPORTS_TELEPHONY),true)
+PRODUCT_PACKAGES += \
+    init.class_main.sh \
+    init.qti.telephony.rc
+endif
 
 # Sensors
 PRODUCT_PACKAGES += \
