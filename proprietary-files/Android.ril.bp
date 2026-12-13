@@ -1,0 +1,24 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_prebuilt_library_shared {
+    name: "libril-qc-hal-qmi",
+    defaults: ["libril-qc-hal-qmi_deps"],
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: select(soong_config_variable("xiaomi_kona", "ril_hal_qmi_lib"), {
+                "legacy": [":libril-qc-hal-qmi-legacy"],
+                default: [":libril-qc-hal-qmi-default"],
+            }),
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
