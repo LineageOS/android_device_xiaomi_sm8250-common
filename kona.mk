@@ -304,6 +304,10 @@ PRODUCT_PACKAGES += \
     libqti_vndfwk_detect.vendor \
     libvndfwk_detect_jni.qti.vendor # Needed by CNE app
 
+# RIL
+PRODUCT_PACKAGES += \
+    libril-qc-hal-qmi
+
 # Rootdir
 PRODUCT_PACKAGES += \
     fstab.qcom \

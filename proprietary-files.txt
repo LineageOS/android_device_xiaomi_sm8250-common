@@ -1,4 +1,5 @@
 # Unpinned blobs from munch-user 13 RKQ1.211001.001 V816.0.9.0.ULMMIXM release-keys
+# alioth: alioth_global-user 13 RKQ1.211001.001 V816.0.3.0.TKHMIXM release-keys
 # lmi: lmi-user 11 RKQ1.200826.002 V12.5.3.0.RJKMIXM release-keys
 # marvel: marvel-user 17 marvel_g A171WEH.20 release-keys
 
@@ -582,7 +583,7 @@ vendor/lib64/libqcrilFramework.so
 vendor/lib64/libqcrildatactl.so
 vendor/lib64/libqrtr.so
 vendor/lib64/libqsocket.so
-vendor/lib64/libril-qc-hal-qmi.so
+vendor/lib64/libril-qc-hal-qmi.so;FILEGROUP=libril-qc-hal-qmi_default;EXTRACT_ONLY
 vendor/lib64/libril-qc-logger.so
 vendor/lib64/libril-qc-ltedirectdisc.so
 vendor/lib64/libril-qc-radioconfig.so
@@ -623,6 +624,9 @@ vendor/radio/qcril_database/upgrade/7_version_update_ecc_table.sql
 vendor/radio/qcril_database/upgrade/8_version_update_ecc_table.sql
 vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 vendor/radio/qcril_database/qcril.db
+
+# RIL (legacy modem EFS request layout) - from alioth
+vendor/lib64/libril-qc-hal-qmi.so:vendor/lib64/legacy/libril-qc-hal-qmi.so;FILEGROUP=libril-qc-hal-qmi_legacy;EXTRACT_ONLY|cce711cb9ba7a933570fc2438da53be2f518ab14|69c3e60b7009c387d0121c8cf917a7ce805d540d
 
 # Secure element
 vendor/bin/hw/vendor.qti.secure_element@1.2-service

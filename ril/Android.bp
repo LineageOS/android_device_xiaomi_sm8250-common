@@ -1,0 +1,29 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// The layout of the modem EFS requests sent by this library has to match the
+// modem firmware. Devices with modem firmware that expects the smaller legacy
+// layout (512 instead of 544 bytes) can select the matching library with:
+//
+// $(call soong_config_set,xiaomi_kona,ril_hal_qmi_lib,legacy)
+cc_prebuilt_library_shared {
+    name: "libril-qc-hal-qmi",
+    defaults: ["libril-qc-hal-qmi_deps"],
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: select(soong_config_variable("xiaomi_kona", "ril_hal_qmi_lib"), {
+                "legacy": ["//vendor/xiaomi/sm8250-common:libril-qc-hal-qmi_legacy"],
+                default: ["//vendor/xiaomi/sm8250-common:libril-qc-hal-qmi_default"],
+            }),
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}

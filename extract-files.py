@@ -4,6 +4,12 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.bp_builder import BpBuilder
+from extract_utils.bp_encoder import BpJSONEncoder
+from extract_utils.elf import (
+    get_file_machine_bits_libs,
+    remove_libs_so_ending,
+)
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -15,6 +21,7 @@ from extract_utils.fixups_blob import (
 from extract_utils.fixups_lib import (
     lib_fixups,
     lib_fixups_user_type,
+    run_libs_fixup,
 )
 
 blob_fixups: blob_fixups_user_type = {
@@ -26,7 +33,10 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('.*seclabel u:r:mi_thermald:s0\n', ''),
     'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
         .add_line_if_missing('gettid: 1'),
-    'vendor/lib64/libril-qc-hal-qmi.so': blob_fixup()
+    (
+        'vendor/lib64/legacy/libril-qc-hal-qmi.so',
+        'vendor/lib64/libril-qc-hal-qmi.so',
+    ): blob_fixup()
         .binary_regex_replace(b'ro.product.vendor.device', b'ro.vendor.radio.midevice'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
         .add_needed('libcrypto_shim.so'),
@@ -50,6 +60,7 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 namespace_imports = [
+    'device/xiaomi/sm8250-common',
     'hardware/qcom-caf/sm8250',
     'hardware/qcom-caf/wlan',
     'hardware/xiaomi',
@@ -67,6 +78,28 @@ module = ExtractUtilsModule(
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
 )
+
+
+def write_ril_lib_deps(ctx, packages_ctx, *args, **kwargs):
+    """Generate the dependencies of the library defined in ril/Android.bp"""
+    _, _, libs = get_file_machine_bits_libs(
+        f'{packages_ctx.vendor_prop_path}/vendor/lib64/libril-qc-hal-qmi.so',
+        gen_deps=True,
+    )
+    deps = run_libs_fixup(
+        packages_ctx.lib_fixups, remove_libs_so_ending(libs), 'vendor'
+    )
+
+    (
+        BpBuilder(BpJSONEncoder(legacy=ctx.legacy))
+        .set_rule_name('cc_defaults')
+        .name('libril-qc-hal-qmi_deps')
+        .set('target', {'android_arm64': {'shared_libs': deps}})
+        .write(ctx.bp_out)
+    )
+
+
+module.proprietary_files[0].add_post_makefile_generation_fn(write_ril_lib_deps)
 
 module.add_proprietary_file('proprietary-files-phone.txt').add_copy_files_guard(
     'TARGET_IS_TABLET', 'true', invert=True
