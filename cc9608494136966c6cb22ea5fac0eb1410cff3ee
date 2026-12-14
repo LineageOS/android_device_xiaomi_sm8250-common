@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "202d17bd_5c9ece8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33916
+      },
+      "writtenOn": "2026-12-14T21:22:19Z",
+      "side": 1,
+      "message": "While it works, it breaks charging control (f.e. setting the max charge to 70%). Especially noticeable if the device is connected 24/7, it will strain the battery.",
+      "revId": "cc9608494136966c6cb22ea5fac0eb1410cff3ee",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
