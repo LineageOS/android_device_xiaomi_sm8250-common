@@ -33,6 +33,24 @@
       "message": "Id9d8d9d2ed27dad2754abfa3887ee1a1ff97875a introduced similar - but ok - guess it\u0027s not worth changing change ID",
       "revId": "d6452d4ff1eb66ea136317515f1d1dbccfe1e464",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ca59d77d_0685d63c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38072
+      },
+      "writtenOn": "2026-12-14T08:11:00Z",
+      "side": 1,
+      "message": "Thanks for moving this. The +2 was dropped on PS2. Сould you re-vote?",
+      "parentUuid": "120f415a_940f2890",
+      "revId": "d6452d4ff1eb66ea136317515f1d1dbccfe1e464",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
