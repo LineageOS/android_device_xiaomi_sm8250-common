@@ -16,6 +16,24 @@
       "message": "While it works, it breaks charging control (f.e. setting the max charge to 70%). Especially noticeable if the device is connected 24/7, it will strain the battery.",
       "revId": "cc9608494136966c6cb22ea5fac0eb1410cff3ee",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6e3dc96_c6c742b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38511
+      },
+      "writtenOn": "2026-12-17T05:07:44Z",
+      "side": 1,
+      "message": "Thanks, you\u0027re right. The PMIC side worked, but on cmi flash charging goes through the bq2597x charge pump, which doesn\u0027t follow the CHG_DISABLE/FCC votes. If a PD/QC3 session was running when the limit was reached, the battery kept charging past it (I had only tested with a 5 V source). I uploaded \"power: supply: ti: Keep the charge pump off while FCC is voted to 0\" to the same topic, which stops flash charging while FCC is voted to 0. Could you test again with your fast charger and a 70% limit?",
+      "parentUuid": "202d17bd_5c9ece8f",
+      "revId": "cc9608494136966c6cb22ea5fac0eb1410cff3ee",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
