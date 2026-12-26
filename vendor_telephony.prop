@@ -1,5 +1,4 @@
 # Radio
-persist.radio.multisim.config=dsds
 persist.rcs.supported=0
 persist.vendor.data.iwlan.enable=true
 persist.vendor.data.mode=concurrent
@@ -10,7 +9,6 @@ persist.vendor.radio.custom_ecc=1
 persist.vendor.radio.data_con_rprt=1
 persist.vendor.radio.data_ltd_sys_ind=1
 persist.vendor.radio.dynamic_sar=1
-persist.vendor.radio.enable_temp_dds=true
 persist.vendor.radio.enableadvancedscan=true
 persist.vendor.radio.force_ltd_sys_ind=1
 persist.vendor.radio.force_on_dc=true
@@ -21,4 +19,3 @@ persist.vendor.radio.rat_on=combine
 persist.vendor.radio.redir_party_num=1
 persist.vendor.radio.sib16_support=1
 ro.com.android.dataroaming=true
-ro.telephony.default_network=26,26

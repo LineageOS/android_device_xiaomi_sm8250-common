@@ -143,6 +143,11 @@ TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
 TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor.prop
 ifneq ($(TARGET_DISABLE_TELEPHONY),true)
 TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor_telephony.prop
+ifeq ($(TARGET_TELEPHONY_SINGLE_SIM),true)
+TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor_telephony_ssss.prop
+else
+TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor_telephony_dsds.prop
+endif
 endif
 
 # Recovery
@@ -210,6 +215,9 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
 ifneq ($(TARGET_DISABLE_TELEPHONY),true)
 DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_telephony.xml
+ifneq ($(TARGET_TELEPHONY_SINGLE_SIM),true)
+DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_telephony_dsds.xml
+endif
 endif
 DEVICE_MATRIX_FILE += hardware/qcom-caf/common/compatibility_matrix.xml
 ODM_MANIFEST_SKUS += nfc

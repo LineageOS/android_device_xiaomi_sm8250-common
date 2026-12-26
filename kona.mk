@@ -277,6 +277,13 @@ PRODUCT_PACKAGES += \
     TelephonyOverlayCommon \
     WifiResourcesOverlayCommon
 
+ifneq ($(TARGET_DISABLE_TELEPHONY),true)
+ifeq ($(TARGET_TELEPHONY_SINGLE_SIM),true)
+PRODUCT_PACKAGES += \
+    FrameworkResSingleSimOverlayCommon
+endif
+endif
+
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 # Partitions
