@@ -71,8 +71,8 @@ module = ExtractUtilsModule(
 module.add_proprietary_file('proprietary-files-fingerprint.txt').add_copy_files_guard(
     'TARGET_DISABLE_FINGERPRINT', 'true', invert=True,
 )
-module.add_proprietary_file('proprietary-files-phone.txt').add_copy_files_guard(
-    'TARGET_IS_TABLET', 'true', invert=True
+module.add_proprietary_file('proprietary-files-telephony.txt').add_copy_files_guard(
+    'TARGET_DISABLE_TELEPHONY', 'true', invert=True,
 )
 
 if __name__ == '__main__':

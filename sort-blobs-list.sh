@@ -10,7 +10,7 @@ set -e
 PROPRIETARY_FILES_TXT=(
     "proprietary-files.txt"
     "proprietary-files-fingerprint.txt"
-    "proprietary-files-phone.txt"
+    "proprietary-files-telephony.txt"
 )
 
 # Load sort-blobs-list.py and do some sanity checks
