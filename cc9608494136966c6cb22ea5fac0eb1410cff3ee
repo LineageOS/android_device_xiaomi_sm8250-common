@@ -34,6 +34,24 @@
       "parentUuid": "202d17bd_5c9ece8f",
       "revId": "cc9608494136966c6cb22ea5fac0eb1410cff3ee",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59e8e79c_2b45801a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33916
+      },
+      "writtenOn": "2026-12-26T22:46:05Z",
+      "side": 1,
+      "message": "It works fine for me on cmi now, I\u0027ve tested it for multiple days without issues.",
+      "parentUuid": "e6e3dc96_c6c742b8",
+      "revId": "cc9608494136966c6cb22ea5fac0eb1410cff3ee",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
