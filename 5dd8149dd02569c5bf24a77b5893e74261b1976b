@@ -16,6 +16,24 @@
       "message": "https://github.com/LineageOS/charter/blob/main/ai-coding-assistants.md#annotation\n\nUse \"Assisted-by: LLM\" instead of Claude co-authorship.",
       "revId": "5dd8149dd02569c5bf24a77b5893e74261b1976b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5989f8e0_1cf126fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38511
+      },
+      "writtenOn": "2026-12-27T03:03:26Z",
+      "side": 1,
+      "message": "Done, and I made the same change in 522039.",
+      "parentUuid": "7f3625fd_b4c878ac",
+      "revId": "5dd8149dd02569c5bf24a77b5893e74261b1976b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
